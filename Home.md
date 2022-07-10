@@ -1,10 +1,10 @@
 ```
 #玩具国Minecraft建设省
 #十二周目
-#永恒
+#暗黑落穴
 ```
 
-* 此页面内容为相关剧情，主 wiki 指引请参考 [十二周目 wiki 指引]()
+* 此页面内容为相关剧情，主 wiki 指引请参考 [十二周目筹划委员会](https://github.com/KazukiMan/Loop12/wiki/玩具国-Minecraft-建设省十二周目筹备委员会)
 
 # 玩具国 Minecraft 建设省 十二周目
 「喂！」<br/>
