@@ -13,11 +13,13 @@
 
 2. 相关说明
 
+背景和 wiki：https://github.com/KazukiMan/Loop12/wiki
+
 服务器 mod 列表：
 
 原版服务器修改内容：
 
-背景和 wiki：
+
 
 
 <br/><br/><br/><br/><br/><br/>
