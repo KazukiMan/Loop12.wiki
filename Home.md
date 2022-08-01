@@ -17,7 +17,7 @@
 
 服务器 mod 列表：https://github.com/KazukiMan/Loop12/wiki/十二周目：mod-介绍
 
-原版服务器修改内容：
+原版服务器修改内容：https://github.com/KazukiMan/Loop12/wiki/修改内容：原版
 
 
 
